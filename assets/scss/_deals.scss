@@ -1,0 +1,32 @@
+.deals-count {
+  font-size: var(--font-size-md);
+  color: var(--color-text-muted);
+  margin-bottom: 20px;
+
+  strong {
+    color: #1c0050;
+  }
+}
+
+.deals-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 20px;
+}
+
+.status-message {
+  text-align: center;
+  padding: var(--spacing-3xl) var(--spacing-lg);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xl);
+
+  &--error {
+    color: var(--color-accent);
+  }
+}
+
+@media (max-width: 600px) {
+  .deals-list {
+    grid-template-columns: 1fr;
+  }
+}

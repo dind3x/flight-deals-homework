@@ -1,0 +1,68 @@
+/* ===================================================
+   Theme Variables (Colors, Spacing, Typography)
+   =================================================== */
+
+:root {
+  /* Primary Colors */
+  --color-primary: #1c0050;
+  --color-primary-light: #6b0fa8;
+  --color-primary-dark: #0a0025;
+
+  /* Accent Colors */
+  --color-accent: #c7007e;
+  --color-accent-light: #ebaccd;
+  --color-gold: #f5a623;
+
+  /* Neutral Colors */
+  --color-white: #ffffff;
+  --color-bg-light: #f2f0f7;
+  --color-border: #ddd6f0;
+  --color-text-muted: #8070a0;
+  --color-text-secondary: #b0a0c8;
+
+  /* Success / Status Colors */
+  --color-success: #2a7a35;
+  --color-success-bg: #edf7ee;
+  --color-success-border: #c3e6c6;
+  --color-error: #d32f2f;
+
+  /* Discount Club (DC) Colors */
+  --color-dc-bg: #fff8eb;
+  --color-dc-bg-alt: #fff3d6;
+  --color-dc-border: #f5d88a;
+  --color-dc-text: #b07000;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 20px;
+  --spacing-2xl: 28px;
+  --spacing-3xl: 40px;
+  --spacing-4xl: 56px;
+
+  /* Font Sizes */
+  --font-size-xs: 0.6875rem;
+  --font-size-sm: 0.75rem;
+  --font-size-base: 0.8125rem;
+  --font-size-md: 0.875rem;
+  --font-size-lg: 0.9375rem;
+  --font-size-xl: 1rem;
+  --font-size-2xl: 1.125rem;
+  --font-size-3xl: 1.5rem;
+  --font-size-4xl: 2rem;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-2xl: 12px;
+  --radius-full: 20px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 4px rgba(28, 0, 80, 0.06);
+  --shadow-md: 0 2px 10px rgba(28, 0, 80, 0.07);
+  --shadow-lg: 0 8px 28px rgba(28, 0, 80, 0.15);
+}

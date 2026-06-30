@@ -1,0 +1,43 @@
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg) var(--spacing-4xl);
+}
+
+.page-header {
+  background: linear-gradient(135deg, #1c0050 0%, #6b0fa8 60%, #c7007e 100%);
+  margin-bottom: var(--spacing-2xl);
+  padding: 0 16px;
+
+  &-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 40px 0 44px;
+    text-align: center;
+    color: var(--color-white);
+  }
+}
+
+.page-title {
+  font-size: var(--font-size-4xl);
+  font-weight: 800;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+
+.page-subtitle {
+  font-size: 1rem;
+  opacity: 0.85;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.page-content-wrapper {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .page-title {
+    font-size: 1.5rem;
+  }
+}

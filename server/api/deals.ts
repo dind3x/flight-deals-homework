@@ -1,0 +1,118 @@
+import type { FlightDeal } from '~/types/deal'
+
+const DEALS: FlightDeal[] = [
+  {
+    id: 1,
+    destination: 'Budapest',
+    image: 'https://picsum.photos/seed/budapest/480/280',
+    regularPrice: 89,
+    salePrice: 49,
+    dcPrice: 39,
+    currency: 'EUR',
+  },
+  {
+    id: 2,
+    destination: 'Rome',
+    image: 'https://picsum.photos/seed/rome/480/280',
+    regularPrice: 129,
+    salePrice: 79,
+    dcPrice: 65,
+    currency: 'EUR',
+  },
+  {
+    id: 3,
+    destination: 'Barcelona',
+    image: 'https://picsum.photos/seed/barcelona/480/280',
+    regularPrice: 119,
+    salePrice: 69,
+    dcPrice: 55,
+    currency: 'EUR',
+  },
+  {
+    id: 4,
+    destination: 'Prague',
+    image: 'https://picsum.photos/seed/prague/480/280',
+    regularPrice: 75,
+    salePrice: 39,
+    dcPrice: 29,
+    currency: 'EUR',
+  },
+  {
+    id: 5,
+    destination: 'Vienna',
+    image: 'https://picsum.photos/seed/vienna/480/280',
+    regularPrice: 95,
+    salePrice: 55,
+    dcPrice: 44,
+    currency: 'EUR',
+  },
+  {
+    id: 6,
+    destination: 'Amsterdam',
+    image: 'https://picsum.photos/seed/amsterdam/480/280',
+    regularPrice: 145,
+    salePrice: 98,
+    dcPrice: 95,
+    currency: 'EUR',
+  },
+  {
+    id: 7,
+    destination: 'London',
+    image: 'https://picsum.photos/seed/london/480/280',
+    regularPrice: 159,
+    salePrice: 109,
+    dcPrice: 89,
+    currency: 'EUR',
+  },
+  {
+    id: 8,
+    destination: 'Warsaw',
+    image: 'https://picsum.photos/seed/warsaw/480/280',
+    regularPrice: 65,
+    salePrice: 35,
+    dcPrice: 25,
+    currency: 'EUR',
+  },
+  {
+    id: 9,
+    destination: 'Lisbon',
+    image: 'https://picsum.photos/seed/lisbon/480/280',
+    regularPrice: 135,
+    salePrice: 85,
+    dcPrice: 69,
+    currency: 'EUR',
+  },
+  {
+    id: 10,
+    destination: 'Athens',
+    image: 'https://picsum.photos/seed/athens/480/280',
+    regularPrice: 110,
+    salePrice: 65,
+    dcPrice: 52,
+    currency: 'EUR',
+  },
+  {
+    id: 11,
+    destination: 'Dubrovnik',
+    image: 'https://picsum.photos/seed/dubrovnik/480/280',
+    regularPrice: 99,
+    salePrice: 59,
+    dcPrice: 47,
+    currency: 'EUR',
+  },
+  {
+    id: 12,
+    destination: 'Reykjavik',
+    image: 'https://picsum.photos/seed/reykjavik/480/280',
+    regularPrice: 199,
+    salePrice: 149,
+    dcPrice: 119,
+    currency: 'EUR',
+  },
+]
+
+export default defineEventHandler(async () => {
+  await new Promise((resolve) => setTimeout(resolve, 350))
+
+  return [...DEALS].sort(() => Math.random() - 0.5)
+})
